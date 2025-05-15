@@ -27,6 +27,18 @@ The indexer is flexible enough to support all chains that Uniswap V3 is deployed
 3. Run Codegen:
    `pnpm run codegen`
 
+## Configuration
+
+1. Configure these items in the `config.yaml` file to match with the deployed factory:
+- UniswapV3Factory address
+- start_block number
+
+2. Configure these items in the `chains.ts` file to match your contracts:
+- stablecoin Wrapped Native Pool Address,
+- stablecoin addresses,
+- whitelist tokens,
+- factory address
+
 ## Usage
 
 Start the indexer:
